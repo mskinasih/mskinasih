@@ -51,7 +51,7 @@ I am constantly learning, building, and using technology to make a helpful impac
 ### 📊 GitHub Statistics
 
 <p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mskinasih&theme=dark&hide_border=true" alt="Mutia's GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=mskinasih&theme=dark&hide_border=true" alt="Mutia's GitHub Streak" />
 </p>
 
 <p align="left">
