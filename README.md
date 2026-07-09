@@ -1,4 +1,4 @@
-# <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&color=FFB6C1&vCenter=true&width=450&lines=Hola%2C+Mutia%27s+here+🦖" alt="Typing SVG" />
+# <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&color=FFB6C1&vCenter=true&width=450&lines=Hola%2C+Mutia%27s+here+%F0%9F%A6%96" alt="Typing SVG" />
 
 
 
@@ -28,7 +28,7 @@ I am constantly learning, building, and using technology to make a helpful impac
 
 #### Programming & Core
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Antigravity](https://img.shields.io/badge/antigravity-🚀-purple?style=for-the-badge)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 
 
 
@@ -52,7 +52,7 @@ I am constantly learning, building, and using technology to make a helpful impac
 
 <p align="left">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark&hide_border=true" alt="Mutia's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mskinasih&show_icons=true&theme=dark&hide_border=true" alt="Mutia's GitHub Stats" />
 
 </p>
 
