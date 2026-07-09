@@ -51,10 +51,13 @@ I am constantly learning, building, and using technology to make a helpful impac
 ### 📊 GitHub Statistics
 
 <p align="left">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=mskinasih&show_icons=true&theme=dark&hide_border=true" alt="Mutia's GitHub Stats" />
-
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mskinasih&theme=dark&hide_border=true" alt="Mutia's GitHub Streak" />
 </p>
+
+<p align="left">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mskinasih&theme=github_dark" alt="Mutia's GitHub Summary" />
+</p>
+
 
 
 
